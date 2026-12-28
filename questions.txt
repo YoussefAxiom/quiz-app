@@ -1,0 +1,13 @@
+# One question per line: question|option1|option2|option3|option4|correct option number
+# Lines starting with # are comments. Blank lines are ignored.
+
+Which header is needed for std::cout?|iostream|fstream|string|vector|1
+Which type stores a whole number?|double|int|string|char|2
+What is the index of the first element of an array?|0|1|-1|10|1
+Which keyword makes a variable read-only?|const|static|void|break|1
+What does std::vector store?|one value only|a list of values of the same type|text only|nothing|2
+Which operator checks two values for equality?|==|=|!=|>|1
+Which loop always runs at least once?|for|while|do-while|if|3
+Which header is needed to write to a file?|iostream|fstream|iomanip|cmath|2
+What does a function return type of void mean?|It returns 0|It returns a string|It returns nothing|It returns true|3
+Which one is a valid C++ comment?|// comment|# comment|< comment >|<!-- comment -->|1

@@ -40,3 +40,10 @@ Lines that start with `#` and blank lines are ignored, so you can add comments. 
 - Turning one line into a `struct` (question, four options, correct answer) and keeping all questions in a `vector`.
 - Validating both the file and the user's answers, and reporting a skipped line instead of crashing.
 - Keeping the score and a list of wrong answers so the result is useful, not just a number.
+
+## Interview question
+
+**A line in the questions file is broken. What should the program do?**
+
+Skip that line, say which line number was skipped, and keep going. Stopping the whole quiz for one bad row punishes the user for a file problem, and silently dropping it hides the bug. The count of skipped lines is the signal that the file needs fixing.
+
